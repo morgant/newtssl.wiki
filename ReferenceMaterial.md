@@ -10,3 +10,4 @@ Newton OS & NewtonScript:
   * http://marc.info/?l=newtontalk&m=122928203219521&w=2
   * http://marc.info/?l=newtontalk&m=119368492406155&w=2
   * http://marc.info/?l=newtontalk&m=109912944024199&w=2
+  * [Retro-Newton | SSL: An Exercise for the Reader](http://retronewton.blogspot.com/2015/02/ssl-exercise-for-reader.html) by Jake Bordens
