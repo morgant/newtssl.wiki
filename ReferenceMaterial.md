@@ -1,8 +1,10 @@
 OpenSSL & embedded SSL implementations:
 
   * [mbed TLS](https://tls.mbed.org) (née [PolarSSL](http://www.polarssl.org/))
-  * [mbed TLD High Level Design](https://tls.mbed.orghigh-level-design)
+  * [mbed TLS High Level Design](https://tls.mbed.orghigh-level-design)
   * [Reduce mbed TLS's memory and storage footprint](https://tls.mbed.org/kb/how-to/reduce-polarssl-memory-and-storage-footprint)
+  * [WolfSSL](https://wolfssl.com/wolfSSL/Products-wolfssl.html) (née CyaSSL)
+  * [WolfSSL Portability](https://wolfssl.com/wolfSSL/Docs-wolfssl-manual-5-portability.html)
   * [Embedded.com: Implementing SSL on 8-bit micros](http://www.embedded.com/design/prototyping-and-development/4006433/Implementing-SSL-on-8-bit-micros)
 
 Newton OS & NewtonScript:
